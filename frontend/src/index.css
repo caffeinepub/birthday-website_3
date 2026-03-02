@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;0,6..96,800;0,6..96,900;1,6..96,400;1,6..96,500;1,6..96,600;1,6..96,700;1,6..96,800;1,6..96,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Black and white palette */
+    --background: oklch(0% 0 0); /* Pure black */
+    --foreground: oklch(100% 0 0); /* Pure white */
+
+    --card: oklch(10% 0 0); /* Very dark gray */
+    --card-foreground: oklch(100% 0 0);
+
+    --popover: oklch(8% 0 0);
+    --popover-foreground: oklch(100% 0 0);
+
+    --primary: oklch(95% 0 0); /* Light gray/white */
+    --primary-foreground: oklch(0% 0 0);
+
+    --secondary: oklch(20% 0 0); /* Dark gray */
+    --secondary-foreground: oklch(100% 0 0);
+
+    --muted: oklch(15% 0 0);
+    --muted-foreground: oklch(70% 0 0);
+
+    --accent: oklch(90% 0 0); /* Light gray */
+    --accent-foreground: oklch(0% 0 0);
+
+    --destructive: oklch(50% 0.22 25);
+    --destructive-foreground: oklch(98% 0 0);
+
+    --border: oklch(25% 0 0);
+    --input: oklch(20% 0 0);
+    --ring: oklch(95% 0 0);
+
+    --radius: 0.75rem;
+
+    /* Custom colors - grayscale equivalents */
+    --burgundy: oklch(0% 0 0);
+    --maroon: oklch(5% 0 0);
+    --deep-red: oklch(15% 0 0);
+    --gold: oklch(95% 0 0);
+    --champagne: oklch(90% 0 0);
+  }
+
+  .dark {
+    --background: oklch(0% 0 0);
+    --foreground: oklch(100% 0 0);
+
+    --card: oklch(10% 0 0);
+    --card-foreground: oklch(100% 0 0);
+
+    --popover: oklch(8% 0 0);
+    --popover-foreground: oklch(100% 0 0);
+
+    --primary: oklch(95% 0 0);
+    --primary-foreground: oklch(0% 0 0);
+
+    --secondary: oklch(20% 0 0);
+    --secondary-foreground: oklch(100% 0 0);
+
+    --muted: oklch(15% 0 0);
+    --muted-foreground: oklch(70% 0 0);
+
+    --accent: oklch(90% 0 0);
+    --accent-foreground: oklch(0% 0 0);
+
+    --destructive: oklch(50% 0.22 25);
+    --destructive-foreground: oklch(98% 0 0);
+
+    --border: oklch(25% 0 0);
+    --input: oklch(20% 0 0);
+    --ring: oklch(95% 0 0);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  /* Luxury shadows */
+  .shadow-luxury {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8), 0 0 20px rgba(255, 255, 255, 0.1);
+  }
+
+  .shadow-soft {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  }
+
+  /* Glow effect */
+  .glow-effect {
+    animation: glow 3s ease-in-out infinite;
+  }
+
+  @keyframes glow {
+    0%, 100% {
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2), 0 0 40px rgba(255, 255, 255, 0.1);
+    }
+    50% {
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.3), 0 0 60px rgba(255, 255, 255, 0.2);
+    }
+  }
+
+  /* Floating hearts animation */
+  .floating-heart {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 0.2;
+    }
+    50% {
+      transform: translateY(-30px) rotate(10deg);
+      opacity: 0.4;
+    }
+  }
+
+  /* Fade in animation */
+  .fade-in {
+    animation: fadeIn 1s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Shake animation for error */
+  .animate-shake {
+    animation: shake 0.5s ease-in-out;
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+  }
+
+  /* Fade in animation for error text */
+  .animate-fade-in {
+    animation: fadeInText 0.3s ease-in;
+  }
+
+  @keyframes fadeInText {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  /* Film grain effect */
+  .film-grain::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='2.5' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    opacity: 0.03;
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  /* Vignette effect */
+  .vignette::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, transparent 50%, rgba(0, 0, 0, 0.5) 100%);
+    pointer-events: none;
+    z-index: 9998;
+  }
+
+  /* Light flare styles */
+  .light-flare {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.15;
+    pointer-events: none;
+  }
+
+  .light-flare-1 {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+    top: 10%;
+    left: 15%;
+    animation: flare1 8s ease-in-out infinite;
+  }
+
+  .light-flare-2 {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(200, 200, 200, 0.2) 0%, transparent 70%);
+    bottom: 20%;
+    right: 20%;
+    animation: flare2 10s ease-in-out infinite;
+  }
+
+  .light-flare-3 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: flare3 12s ease-in-out infinite;
+  }
+
+  @keyframes flare1 {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+      opacity: 0.15;
+    }
+    50% {
+      transform: translate(20px, -20px) scale(1.1);
+      opacity: 0.25;
+    }
+  }
+
+  @keyframes flare2 {
+    0%, 100% {
+      transform: translate(0, 0) scale(1);
+      opacity: 0.1;
+    }
+    50% {
+      transform: translate(-30px, 30px) scale(1.2);
+      opacity: 0.2;
+    }
+  }
+
+  @keyframes flare3 {
+    0%, 100% {
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 0.1;
+    }
+    50% {
+      transform: translate(-50%, -50%) scale(1.15);
+      opacity: 0.2;
+    }
+  }
+}

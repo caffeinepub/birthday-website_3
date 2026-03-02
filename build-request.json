@@ -1,0 +1,54 @@
+{
+  "kind": "build_request",
+  "title": "Fix Love Letter section white screen visibility issue",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-48",
+      "text": "Fix the LoveLetterSection component to ensure the typed letter content is visible by adjusting text color from white to black or dark gray, ensuring sufficient contrast against the white/light paper background",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "the letter that I typed it's gone like I just see white screen over ther fix that"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The typed letter text is clearly visible in the LoveLetterSection",
+        "Text color provides sufficient contrast against the paper background",
+        "Previously entered letter content remains editable and visible"
+      ]
+    },
+    {
+      "id": "REQ-49",
+      "text": "Verify the LoveLetterSection textarea or input field has appropriate black or dark gray text color and placeholder styling that contrasts with the white/light background",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The textarea input field displays black or dark gray text",
+        "Placeholder text is visible with appropriate contrast",
+        "The handwriting-style font remains applied and legible"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain the handwriting-style font (Cormorant Garamond or similar) for the letter text",
+    "Preserve the premium paper background design",
+    "Keep the black and white color scheme consistent with the rest of the website"
+  ],
+  "nonGoals": [
+    "Changing the paper background texture or design",
+    "Modifying the scroll-triggered animations",
+    "Altering the editable functionality of the letter content"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

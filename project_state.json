@@ -1,0 +1,526 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 23,
+  "summary": "Luxurious, romantic birthday website for boyfriend with black and white theme, Vogue-style editorial fonts, and cinematic animations",
+  "architectural_notes": [
+    "Editorial, cinematic, minimal design style with large sections and breathing space",
+    "Smooth gradients, subtle light flares, soft shadows throughout",
+    "Vertical flow layout (no grid), full-width and centered content",
+    "Smooth scroll interactions with fade-in text and slow parallax effects",
+    "Photo sections should detect image orientation and adjust container aspect ratio accordingly",
+    "Vogue-style editorial fonts for all typography",
+    "Black and white color scheme throughout the entire website"
+  ],
+  "known_issues": [
+    "Love Letter section displays white screen, previously typed letter content is not visible"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-implement-a-full-screen-hero-section-with-happy-birthday-my-love-headline-editable-name-field-in-elegant-serif-typography-and-a-rich-red-gradient-background-with-subtle-sparkle-or-bokeh-effects",
+      "title": "Implement a full-screen hero section with 'Happy Birthday, My Love' headline, editable name field in elegant serif typography, and a rich red gradient background with subtle sparkle or bokeh effects",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-vertical-timeline-our-journey-section-where-each-memory-is-displayed-as-a-separate-full-width-section-with-an-image-short-editable-text-and-gentle-slide-or-fade-in-animations-on-scroll",
+      "title": "Create a vertical timeline 'Our Journey' section where each memory is displayed as a separate full-width section with an image, short editable text, and gentle slide or fade-in animations on scroll",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-why-you-re-my-favorite-person-section-displaying-one-quote-or-reason-per-screen-with-center-aligned-text-on-textured-maroon-backgrounds",
+      "title": "Build 'Why You're My Favorite Person' section displaying one quote or reason per screen with center-aligned text on textured maroon backgrounds",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-photo-moments-section-with-one-large-full-width-or-centered-photo-per-section-soft-film-grain-or-vignette-effect-and-slow-zoom-in-animation-while-scrolling",
+      "title": "Implement 'Photo Moments' section with one large full-width or centered photo per section, soft film grain or vignette effect, and slow zoom-in animation while scrolling",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-love-letter-section-with-handwritten-style-font-premium-paper-background-design-and-fully-editable-text-content",
+      "title": "Create a 'Love Letter' section with handwritten-style font, premium paper background design, and fully editable text content",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-an-elegant-countdown-timer-with-minimal-design-and-gold-accented-numbers-counting-down-to-a-specific-date-and-time",
+      "title": "Build an elegant countdown timer with minimal design and gold-accented numbers counting down to a specific date and time",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-final-reveal-section-with-a-button-or-scroll-triggered-mechanism-that-reveals-a-hidden-birthday-wish-song-reference-or-surprise-note-with-soft-glow-animation",
+      "title": "Implement a 'Final Reveal' section with a button or scroll-triggered mechanism that reveals a hidden birthday wish, song reference, or surprise note with soft glow animation",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-settings-or-customization-panel-allowing-users-to-edit-all-text-content-upload-images-adjust-primary-and-accent-colors-deep-red-maroon-gold-champagne-ivory-and-toggle-background-music-playback",
+      "title": "Create a settings or customization panel allowing users to edit all text content, upload images, adjust primary and accent colors (deep red, maroon, gold, champagne, ivory), and toggle background music playback",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-entire-website-is-fully-mobile-responsive-with-smooth-scroll-behavior-parallax-backgrounds-fade-in-text-animations-and-touch-friendly-interactions",
+      "title": "Ensure the entire website is fully mobile responsive with smooth scroll behavior, parallax backgrounds, fade-in text animations, and touch-friendly interactions",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-luxurious-design-system-using-deep-red-maroon-wine-and-burgundy-as-primary-colors-soft-gold-champagne-and-ivory-as-accents-with-smooth-gradients-subtle-light-flares-soft-shadows-premium-serif-fonts-for-headings-and-modern-sans-serif-for-body-text-throughout-the-entire-website",
+      "title": "Apply a cohesive luxurious design system using deep red, maroon, wine, and burgundy as primary colors, soft gold, champagne, and ivory as accents, with smooth gradients, subtle light flares, soft shadows, premium serif fonts for headings, and modern sans-serif for body text throughout the entire website",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-modify-the-photomomentssection-component-to-detect-uploaded-image-orientation-portrait-vs-landscape-and-dynamically-adjust-the-container-layout-so-portrait-images-display-in-portrait-mode-and-landscape-images-display-in-landscape-mode-ensuring-the-entire-photo-is-visible-without-cropping",
+      "title": "Modify the PhotoMomentsSection component to detect uploaded image orientation (portrait vs landscape) and dynamically adjust the container layout so portrait images display in portrait mode and landscape images display in landscape mode, ensuring the entire photo is visible without cropping",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-delete-button-icon-to-each-uploaded-photo-in-the-photomomentssection-component-that-allows-users-to-remove-individual-photos-from-the-gallery",
+      "title": "Add a delete button/icon to each uploaded photo in the PhotoMomentsSection component that allows users to remove individual photos from the gallery",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-delete-button-icon-to-each-memory-item-in-the-ourjourneysection-component-that-allows-users-to-remove-individual-timeline-memories",
+      "title": "Add a delete button/icon to each memory item in the OurJourneySection component that allows users to remove individual timeline memories",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-delete-button-icon-to-each-quote-in-the-favoritepersonsection-component-that-allows-users-to-remove-individual-quotes",
+      "title": "Add a delete button/icon to each quote in the FavoritePersonSection component that allows users to remove individual quotes",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-all-sparkle-and-bokeh-effects-from-the-herosection-component-background",
+      "title": "Remove all sparkle and bokeh effects from the HeroSection component background",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-herosection-component-background-gradient-to-a-very-dark-red-color-scheme-replacing-the-current-rich-red-gradient",
+      "title": "Change the HeroSection component background gradient to a very dark red color scheme, replacing the current rich red gradient",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-font-families-throughout-the-entire-website-to-use-vogue-style-editorial-typography-high-fashion-serif-font-similar-to-didot-bodoni-or-playfair-display-for-headlines-elegant-serif-for-body-text",
+      "title": "Update all font families throughout the entire website to use Vogue-style editorial typography (high-fashion serif font similar to Didot, Bodoni, or Playfair Display for headlines, elegant serif for body text)",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-modify-the-finalrevealsection-component-to-display-a-question-prompt-what-was-the-date-you-were-most-happy-at-with-a-text-input-field-before-revealing-the-surprise-message",
+      "title": "Modify the FinalRevealSection component to display a question prompt 'What was the date you were most happy at?' with a text input field before revealing the surprise message",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-answer-validation-in-finalrevealsection-that-only-reveals-the-surprise-message-when-the-user-enters-28-sep-2024-case-insensitive-with-flexible-date-format-parsing",
+      "title": "Implement answer validation in FinalRevealSection that only reveals the surprise message when the user enters '28 sep 2024' (case-insensitive, with flexible date format parsing)",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-style-the-unlock-question-interface-in-finalrevealsection-with-luxury-design-matching-the-website-s-dark-red-theme-gold-accents-and-vogue-style-editorial-typography",
+      "title": "Style the unlock question interface in FinalRevealSection with luxury design matching the website's dark red theme, gold accents, and Vogue-style editorial typography",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-favoritepersonsection-component-from-the-app-tsx-file-and-delete-all-associated-imports",
+      "title": "Remove the FavoritePersonSection component from the App.tsx file and delete all associated imports",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-all-react-query-hooks-and-mutations-related-to-quotes-from-usequeries-ts",
+      "title": "Remove all React Query hooks and mutations related to quotes from useQueries.ts",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-file-input-control-to-the-settingspanel-component-that-allows-users-to-upload-an-audio-file-mp3-wav-or-ogg-format-for-background-music",
+      "title": "Add a file input control to the SettingsPanel component that allows users to upload an audio file (MP3, WAV, or OGG format) for background music",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-backgroundmusic-component-to-fetch-and-play-the-user-uploaded-music-file-from-backend-storage-instead-of-using-a-hardcoded-audio-source",
+      "title": "Update the BackgroundMusic component to fetch and play the user-uploaded music file from backend storage instead of using a hardcoded audio source",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-react-query-hooks-in-usequeries-ts-for-uploading-music-files-to-backend-and-fetching-the-stored-music-file",
+      "title": "Add React Query hooks in useQueries.ts for uploading music files to backend and fetching the stored music file",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-upload-progress-and-success-error-feedback-in-the-settingspanel-when-users-upload-music-files",
+      "title": "Display upload progress and success/error feedback in the SettingsPanel when users upload music files",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-section-or-interface-in-the-settingspanel-component-that-allows-users-to-input-a-spotify-song-url-or-search-query-to-extract-a-song-from-spotify",
+      "title": "Add a new section or interface in the SettingsPanel component that allows users to input a Spotify song URL or search query to extract a song from Spotify",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-react-query-hooks-in-usequeries-ts-for-extracting-songs-from-spotify-via-backend-and-fetching-the-extracted-song-metadata",
+      "title": "Add React Query hooks in useQueries.ts for extracting songs from Spotify via backend and fetching the extracted song metadata",
+      "reqIds": [
+        "REQ-31"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-duration-selection-control-in-the-settingspanel-that-allows-users-to-specify-a-custom-start-time-and-end-time-or-duration-length-for-the-extracted-spotify-song",
+      "title": "Add a duration selection control in the SettingsPanel that allows users to specify a custom start time and end time (or duration length) for the extracted Spotify song",
+      "reqIds": [
+        "REQ-32"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-backgroundmusic-component-to-respect-the-custom-duration-settings-when-playing-the-spotify-extracted-song-starting-playback-at-the-specified-start-time-and-stopping-at-the-specified-end-time",
+      "title": "Update the BackgroundMusic component to respect the custom duration settings when playing the Spotify-extracted song, starting playback at the specified start time and stopping at the specified end time",
+      "reqIds": [
+        "REQ-34"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-feedback-in-the-settingspanel-showing-the-extraction-progress-success-error-messages-and-the-selected-custom-duration-after-a-spotify-song-is-extracted-and-configured",
+      "title": "Display feedback in the SettingsPanel showing the extraction progress, success/error messages, and the selected custom duration after a Spotify song is extracted and configured",
+      "reqIds": [
+        "REQ-35"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-file-input-control-to-the-settingspanel-component-that-allows-users-to-select-video-files-mp4-webm-mov-avi-formats-from-their-device-gallery-for-audio-extraction",
+      "title": "Add a file input control to the SettingsPanel component that allows users to select video files (MP4, WebM, MOV, AVI formats) from their device gallery for audio extraction",
+      "reqIds": [
+        "REQ-36"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-frontend-logic-to-extract-audio-from-selected-video-files-using-the-web-audio-api-or-mediarecorder-api-converting-the-extracted-audio-to-a-compatible-format-mp3-wav-or-ogg-for-playback",
+      "title": "Implement frontend logic to extract audio from selected video files using the Web Audio API or MediaRecorder API, converting the extracted audio to a compatible format (MP3, WAV, or OGG) for playback",
+      "reqIds": [
+        "REQ-37"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-extraction-progress-feedback-in-the-settingspanel-showing-percentage-complete-success-messages-when-extraction-finishes-and-error-messages-if-extraction-fails",
+      "title": "Display extraction progress feedback in the SettingsPanel showing percentage complete, success messages when extraction finishes, and error messages if extraction fails",
+      "reqIds": [
+        "REQ-38"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-after-successful-audio-extraction-automatically-upload-the-extracted-audio-file-to-the-backend-using-the-existing-music-upload-mutation-in-usequeries-ts-replacing-any-previously-uploaded-music",
+      "title": "After successful audio extraction, automatically upload the extracted audio file to the backend using the existing music upload mutation in useQueries.ts, replacing any previously uploaded music",
+      "reqIds": [
+        "REQ-39"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-frontend-index-css-file-to-replace-all-burgundy-maroon-wine-deep-red-color-definitions-in-css-variables-with-black-000000-or-oklch-0-0-0-and-white-ffffff-or-oklch-100-0-0-equivalents-maintaining-the-existing-variable-structure-for-backgrounds-foregrounds-borders-and-accents",
+      "title": "Update the frontend/index.css file to replace all burgundy, maroon, wine, deep red color definitions in CSS variables with black (#000000 or oklch(0% 0 0)) and white (#ffffff or oklch(100% 0 0)) equivalents, maintaining the existing variable structure for backgrounds, foregrounds, borders, and accents",
+      "reqIds": [
+        "REQ-40"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-frontend-tailwind-config-js-file-to-replace-all-oklch-color-definitions-in-the-theme-extend-colors-section-with-black-and-white-equivalents-replace-burgundy-maroon-wine-colors-with-black-shades-replace-gold-champagne-colors-with-white-or-light-gray-shades-maintaining-the-same-color-key-names-for-compatibility",
+      "title": "Update the frontend/tailwind.config.js file to replace all OKLCH color definitions in the theme.extend.colors section with black and white equivalents: replace burgundy/maroon/wine colors with black shades, replace gold/champagne colors with white or light gray shades, maintaining the same color key names for compatibility",
+      "reqIds": [
+        "REQ-41"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-herosection-component-background-gradient-to-use-black-and-white-colors-instead-of-the-current-very-dark-red-replacing-gradient-to-b-from-burgundy-950-via-burgundy-900-to-burgundy-950-classes-with-equivalent-black-to-gray-gradients",
+      "title": "Update the HeroSection component background gradient to use black and white colors instead of the current very dark red, replacing gradient-to-b from-burgundy-950 via-burgundy-900 to-burgundy-950 classes with equivalent black-to-gray gradients",
+      "reqIds": [
+        "REQ-42"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-section-components-ourjourneysection-photomomentssection-lovelettersection-countdowntimer-finalrevealsection-to-replace-burgundy-maroon-background-colors-and-gold-accent-colors-with-black-white-and-grayscale-equivalents-throughout-all-background-classes-border-colors-and-text-accent-colors",
+      "title": "Update all section components (OurJourneySection, PhotoMomentsSection, LoveLetterSection, CountdownTimer, FinalRevealSection) to replace burgundy/maroon background colors and gold accent colors with black, white, and grayscale equivalents throughout all background classes, border colors, and text accent colors",
+      "reqIds": [
+        "REQ-44"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-settingspanel-component-styling-to-replace-burgundy-backgrounds-and-gold-accents-with-black-and-white-theme-colors-including-panel-background-button-colors-input-borders-and-all-interactive-element-states-hover-focus-active",
+      "title": "Update the SettingsPanel component styling to replace burgundy backgrounds and gold accents with black and white theme colors, including panel background, button colors, input borders, and all interactive element states (hover, focus, active)",
+      "reqIds": [
+        "REQ-45"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-countdowntimer-component-to-replace-gold-accented-numbers-and-borders-with-white-or-light-gray-accents-maintaining-the-elegant-minimal-design-while-using-only-black-and-white-color-scheme",
+      "title": "Update the CountdownTimer component to replace gold-accented numbers and borders with white or light gray accents, maintaining the elegant minimal design while using only black and white color scheme",
+      "reqIds": [
+        "REQ-46"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-finalrevealsection-animated-hearts-background-and-revealed-message-styling-to-use-white-gray-or-black-colors-instead-of-the-current-burgundy-gold-theme-ensuring-the-unlock-interface-and-revealed-content-match-the-black-and-white-color-scheme",
+      "title": "Update the FinalRevealSection animated hearts background and revealed message styling to use white, gray, or black colors instead of the current burgundy/gold theme, ensuring the unlock interface and revealed content match the black and white color scheme",
+      "reqIds": [
+        "REQ-47"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-lovelettersection-component-to-ensure-the-typed-letter-content-is-visible-by-adjusting-text-color-from-white-to-black-or-dark-gray-ensuring-sufficient-contrast-against-the-white-light-paper-background",
+      "title": "Fix the LoveLetterSection component to ensure the typed letter content is visible by adjusting text color from white to black or dark gray, ensuring sufficient contrast against the white/light paper background",
+      "reqIds": [
+        "REQ-48"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-verify-the-lovelettersection-textarea-or-input-field-has-appropriate-black-or-dark-gray-text-color-and-placeholder-styling-that-contrasts-with-the-white-light-background",
+      "title": "Verify the LoveLetterSection textarea or input field has appropriate black or dark gray text color and placeholder styling that contrasts with the white/light background",
+      "reqIds": [
+        "REQ-49"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with full-screen layout, elegant typography, and red gradient background with sparkles/bokeh",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Vertical timeline 'Our Journey' section with one memory per section, images, and fade animations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Photo Moments section with full-width photos, film grain effect, and zoom-in scroll animations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Love Letter section with handwritten-style font on premium paper design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Countdown timer with elegant minimal design and gold-accented numbers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Final Reveal section with scroll-triggered hidden message and soft glow animation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Full customization support for text, images, colors, and background music with toggle",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Mobile responsive design with smooth scroll, parallax backgrounds, and fade-in animations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Photo slots should adapt layout based on image orientation (portrait or landscape) to display full photo",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Add delete photo option for each photo",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Make photo slots very small instead of covering the whole page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Add photo upload option in every section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Change homepage to very dark red color theme without sparkles/bokeh effects",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Update all fonts to Vogue-style editorial font throughout the website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Add question prompt to unlock surprise message: 'What was the date you were most happy at?' with answer '28 sep 2024'",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Remove all backend content management operations related to the 'favorite person' quotes section",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Implement backend storage for uploaded music files using the blob storage mixin already present in main.mo",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Add Spotify integration to extract songs and allow users to select custom duration for background music",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-25",
+      "summary": "Implement backend functionality in main.mo to extract song metadata and audio from Spotify using the Spotify Web API, storing the extracted song data for playback",
+      "reqIds": [
+        "REQ-30"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-28",
+      "summary": "Update the backend to store and apply the user-selected custom duration (start and end times) when serving the Spotify-extracted song for playback",
+      "reqIds": [
+        "REQ-33"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-29",
+      "summary": "Add option to extract audio/song from video files selected from gallery",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-30",
+      "summary": "Change the entire website color theme from dark red to black and white",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-34",
+      "summary": "Update the LightFlare component to render grayscale light flares using white, light gray, or subtle gray tones instead of the current gold/warm color scheme, adjusting opacity and blend modes to maintain visual elegance on black backgrounds",
+      "reqIds": [
+        "REQ-43"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Birthday Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

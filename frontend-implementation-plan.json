@@ -1,0 +1,39 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix Love Letter section white screen visibility issue",
+  "requirements": [
+    {
+      "id": "REQ-48",
+      "summary": "Fix LoveLetterSection text visibility by changing text color from white to black/dark gray for proper contrast against the white/light paper background",
+      "acceptanceCriteria": [
+        "The typed letter text is clearly visible in the LoveLetterSection",
+        "Text color provides sufficient contrast against the paper background",
+        "Previously entered letter content remains editable and visible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LoveLetterSection.tsx",
+          "operation": "modify",
+          "description": "Update the textarea styling to use black or dark gray text color (text-black or text-gray-900) instead of white, ensuring the letter content is visible against the white/light paper background from frontend/public/assets/generated/paper-texture.dim_1200x800.png. Preserve the handwriting font (Cormorant Garamond) and scroll-triggered animations while maintaining the premium paper background design."
+        }
+      ]
+    },
+    {
+      "id": "REQ-49",
+      "summary": "Verify and fix textarea input field styling to display black/dark gray text with visible placeholder styling that contrasts with the white/light background",
+      "acceptanceCriteria": [
+        "The textarea input field displays black or dark gray text",
+        "Placeholder text is visible with appropriate contrast",
+        "The handwriting-style font remains applied and legible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LoveLetterSection.tsx",
+          "operation": "modify",
+          "description": "Ensure the textarea element has proper text color classes (text-black or text-gray-900) and placeholder styling (placeholder:text-gray-500 or placeholder:text-gray-600) for sufficient contrast. Verify the Cormorant Garamond handwriting font remains applied and legible. Maintain consistency with the black and white color scheme used throughout the website."
+        }
+      ]
+    }
+  ]
+}
